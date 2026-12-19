@@ -1,0 +1,99 @@
+# Helmet — Netlify configuration (redirects + headers)
+
+# Contact form: one place to change if the Typeform URL ever changes.
+# Renamed pages and retired pages keep working via redirects.
+
+[[redirects]]
+  from = "/contact"
+  to = "https://form.typeform.com/to/UCCUoQBH"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/contact.html"
+  to = "https://form.typeform.com/to/UCCUoQBH"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/work"
+  to = "/portfolio"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/work.html"
+  to = "/portfolio"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/local"
+  to = "/local-series"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/local.html"
+  to = "/local-series"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services"
+  to = "/#services"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services.html"
+  to = "/#services"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/faq"
+  to = "/#faq"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/faq.html"
+  to = "/#faq"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/index.old.html"
+  to = "/"
+  status = 301
+  force = true
+
+# ---- security + caching headers ----
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/*.webp"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/*.jpg"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/*.png"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"

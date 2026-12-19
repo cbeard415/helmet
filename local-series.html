@@ -6,7 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Local Series | Helmet Media</title>
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="helmet local series icon.png">
+    <link rel="icon" type="image/png" href="img/local-series-icon-192.png">
+    <link rel="canonical" href="https://helmet.media/local-series">
     
     <!-- Primary Meta Tags -->
     <meta name="title" content="The Local Series | Helmet Media">
@@ -14,18 +15,20 @@
 
     <!-- Open Graph / Facebook / iMessage / WhatsApp -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://helmet.media/local.html">
+    <meta property="og:url" content="https://helmet.media/local-series">
     <meta property="og:title" content="The Local Series | Helmet Media">
     <meta property="og:description" content="Fast, punchy, and addictive videos for the shops that keep the city alive. Premium cinematography meets the energy of the street.">
-    <!-- Using the local series logo for the social card -->
-    <meta property="og:image" content="https://helmet.media/helmet%20local%20series%20icon.png">
+    <!-- Social card -->
+    <meta property="og:image" content="https://helmet.media/img/og-local-series.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://helmet.media/local.html">
+    <meta property="twitter:url" content="https://helmet.media/local-series">
     <meta property="twitter:title" content="The Local Series | Helmet Media">
     <meta property="twitter:description" content="Fast, punchy, and addictive videos for the shops that keep the city alive. Premium cinematography meets the energy of the street.">
-    <meta property="twitter:image" content="https://helmet.media/helmet%20local%20series%20icon.png">
+    <meta property="twitter:image" content="https://helmet.media/img/og-local-series.jpg">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
@@ -359,41 +362,6 @@
             color: rgba(0, 0, 0, 0.4);
         }
 
-        .price {
-            position: relative;
-            font-size: 1.8em;
-            font-weight: 800;
-            color: var(--text);
-            background: var(--bg);
-        }
-
-        .price::before {
-            content: "";
-            position: absolute;
-            bottom: 0.15em;
-            left: 0;
-            width: 100%;
-            height: 0.2em;
-            background: var(--accent);
-            z-index: -1;
-            opacity: 0.5;
-        }
-
-        .price-currency {
-            font-size: 0.6em;
-            font-weight: 700;
-            vertical-align: top;
-            margin-right: 0.1em;
-        }
-
-        .price-period {
-            display: block;
-            font-size: 0.4em;
-            font-weight: 600;
-            color: rgba(0, 0, 0, 0.6);
-            margin-top: 0.2em;
-        }
-
         .card-button {
             position: relative;
             background: var(--secondary);
@@ -529,28 +497,29 @@
 </head>
 
 <body class="bg-[#0E0E10] text-[#F5F5F7] overflow-x-hidden w-full">
+<a class="skip-link" href="#main">Skip to content</a>
     <div class="noise"></div>
 
     <!-- Navigation -->
     <nav class="fixed top-0 w-full z-50 bg-[#0E0E10]/80 backdrop-blur-xl border-b-2 border-white/5">
         <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-            <div class="flex items-center gap-4 group cursor-pointer" onclick="window.location.href='index.html'">
-                <img src="helmet local series icon.png" alt="Helmet Local Series" class="h-10 md:h-16 w-auto hover:opacity-80 transition-opacity duration-300">
+            <div class="flex items-center gap-4 group cursor-pointer" onclick="window.location.href='/'">
+                <img src="img/helmet-local-series-icon.webp" alt="Helmet Local Series" class="h-10 md:h-16 w-auto hover:opacity-80 transition-opacity duration-300">
                 <span class="hidden md:inline font-bebas text-3xl tracking-tight">LOCAL <span class="text-[#FF3B30]">SERIES</span></span>
             </div>
             <div class="flex items-center gap-4 md:gap-8">
-                <a href="index.html#faq" class="text-[9px] md:text-[10px] font-bold uppercase tracking-[0.3em] opacity-40 hover:opacity-100 hover:text-[#FF3B30] transition-all">FAQ</a>
+                <a href="/#faq" class="text-[9px] md:text-[10px] font-bold uppercase tracking-[0.3em] opacity-40 hover:opacity-100 hover:text-[#FF3B30] transition-all">FAQ</a>
                 <a href="index.html" class="text-[9px] md:text-[10px] font-bold uppercase tracking-[0.3em] opacity-40 hover:opacity-100 hover:text-[#FF3B30] transition-all"><span class="hidden md:inline">Back to </span>Studio</a>
-                <a href="contact.html"><button class="bg-[#FF3B30] text-white px-4 py-2 md:px-5 md:py-2 rounded-full text-[9px] md:text-[10px] font-bold uppercase tracking-widest hover:scale-110 transition-transform">Book a Shoot</button></a>
+                <a href="/contact"><button class="bg-[#FF3B30] text-white px-4 py-2 md:px-5 md:py-2 rounded-full text-[9px] md:text-[10px] font-bold uppercase tracking-widest hover:scale-110 transition-transform">Book a Shoot</button></a>
             </div>
         </div>
     </nav>
 
-    <main>
+    <main id="main">
         <!-- Hero Section -->
         <section class="relative pt-48 pb-32 px-6 overflow-hidden">
             <div class="max-w-7xl mx-auto relative z-10">
-                <div class="absolute -top-10 -left-10 sticker-badge text-sm z-20 float">MADE TO BE SEEN</div>
+                <div class="absolute -top-10 left-0 sticker-badge text-sm z-20 float">MADE TO BE SEEN</div>
                 <h1 class="font-bebas text-8xl md:text-[160px] leading-[0.8] mb-8 gradient-text">
                     DON'T JUST BE A BUSINESS.<br>
                     <span class="text-white">BE A LOCAL</span> <span class="text-[#FF3B30]">LEGEND.</span>
@@ -559,7 +528,7 @@
                     Not content. Something people remember.
                 </p>
                 <div class="flex flex-wrap gap-6">
-                    <a href="contact.html"><button class="btn-action px-10 py-5 rounded-2xl uppercase tracking-tighter text-lg">Let's Shoot</button></a>
+                    <a href="/contact"><button class="btn-action px-10 py-5 rounded-2xl uppercase tracking-tighter text-lg">Let's Shoot</button></a>
                     <div class="flex items-center">
                         <span class="text-xs font-bold text-white/40 uppercase tracking-widest">Trusted by 30+ Local Spots</span>
                     </div>
@@ -586,7 +555,7 @@
                             <div class="absolute inset-0 bg-[#FF3B30]/20 opacity-0 group-hover:opacity-100 transition-opacity z-10 flex items-center justify-center">
                                 <i data-lucide="play" class="w-16 h-16 text-white fill-white float"></i>
                             </div>
-                            <img src="HOB thb.png" class="w-full h-full object-cover grayscale-0 group-hover:scale-110 transition-transform duration-700" alt="House of Beans">
+                            <img src="img/hob-thb.webp" class="w-full h-full object-cover grayscale-0 group-hover:scale-110 transition-transform duration-700" alt="House of Beans" loading="lazy" decoding="async">
                         </div>
                         <div class="p-10 flex flex-col flex-grow">
                             <h3 class="font-bebas text-3xl mb-1 uppercase tracking-tight">House of Beans</h3>
@@ -605,7 +574,7 @@
                             <div class="absolute inset-0 bg-[#FF3B30]/20 opacity-0 group-hover:opacity-100 transition-opacity z-10 flex items-center justify-center">
                                 <i data-lucide="play" class="w-16 h-16 text-white fill-white float"></i>
                             </div>
-                            <img src="buboo thb.png" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" alt="The Buboo">
+                            <img src="img/buboo-thb.webp" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" alt="The Buboo" loading="lazy" decoding="async">
                         </div>
                         <div class="p-10 flex flex-col flex-grow">
                             <h3 class="font-bebas text-3xl mb-1 uppercase tracking-tight">The Buboo Coffee Shop</h3>
@@ -624,7 +593,7 @@
                             <div class="absolute inset-0 bg-[#FF3B30]/20 opacity-0 group-hover:opacity-100 transition-opacity z-10 flex items-center justify-center">
                                 <i data-lucide="play" class="w-16 h-16 text-white fill-white float"></i>
                             </div>
-                            <img src="frame-08.jpg" class="w-full h-full object-cover grayscale-0 group-hover:scale-110 transition-transform duration-700" alt="Sounds Of Toronto">
+                            <img src="img/frame-08.webp" class="w-full h-full object-cover grayscale-0 group-hover:scale-110 transition-transform duration-700" alt="Sounds Of Toronto" loading="lazy" decoding="async">
                         </div>
                         <div class="p-10 flex flex-col flex-grow">
                             <h3 class="font-bebas text-3xl mb-1 uppercase tracking-tight">Sounds Of Toronto</h3>
@@ -700,7 +669,6 @@
                     .tc-feat-icon { width: 24px; height: 24px; }
                     .tc-feat-icon svg { width: 12px; height: 12px; }
                     .tc-features { gap: 8px 6px; }
-                    .tc-price-amount { font-size: 24px; }
                     .tc-cta-btn { padding: 9px 14px; font-size: 10px; }
                 }
                 @media (min-width: 601px) and (max-width: 900px) {
@@ -872,10 +840,7 @@
                     z-index: 1;
                     gap: 8px;
                 }
-                .tc-price-wrap { display: flex; align-items: baseline; gap: 2px; }
-                .tc-price-dollar { font-size: 14px; font-weight: 600; color: rgba(255,255,255,0.6); }
-                .tc-price-amount { font-size: 28px; font-weight: 700; letter-spacing: -0.03em; color: #fff; }
-                .tc-price-tax { font-size: 9px; color: rgba(255,255,255,0.35); margin-left: 2px; }
+                .tc-footer .tc-cta-btn { width: 100%; padding: 13px 18px; text-align: center; }
 
                 .tc-cta-btn {
                     background: #fff;
@@ -943,7 +908,7 @@
             <div class="max-w-7xl mx-auto">
                 <div class="pricing-header">
                     <div class="ph-label">Helmet Media® · Local Series</div>
-                    <h2 class="ph-title">Simple <span>Pricing.</span></h2>
+                    <h2 class="ph-title">Pick Your <span>Package.</span></h2>
                 </div>
 
                 <div class="pricing-grid" id="pricing-grid"></div>
@@ -964,7 +929,6 @@
                             { icon: 'palette', text: 'Color Grading' },
                             { icon: 'bolt', text: 'Fast Delivery' },
                         ],
-                        price: '640',
                         cta: "Let's Talk",
                         color: '#E03030',
                     },
@@ -980,7 +944,6 @@
                             { icon: 'music', text: 'Sound Design' },
                             { icon: 'camera', text: '8 Pro Photos' },
                         ],
-                        price: '990',
                         cta: "Let's Shoot",
                         color: '#C72828',
                     },
@@ -996,7 +959,6 @@
                             { icon: 'wand', text: 'Creative Direction' },
                             { icon: 'sun', text: 'Full Day Shoot' },
                         ],
-                        price: '1340',
                         cta: "Let's Plan This",
                         color: '#B82020',
                     }
@@ -1043,12 +1005,7 @@
                             </div>
                             <div class="tc-divider"></div>
                             <div class="tc-footer">
-                                <div class="tc-price-wrap">
-                                    <span class="tc-price-dollar">$</span>
-                                    <span class="tc-price-amount">${pkg.price}</span>
-                                    <span class="tc-price-tax">+TAX</span>
-                                </div>
-                                <button class="tc-cta-btn" onclick="window.location.href='contact.html'">${pkg.cta}</button>
+                                <button class="tc-cta-btn" onclick="window.location.href='/contact'">${pkg.cta}</button>
                             </div>
                         </div>
                         <div class="tc-triangle"></div>
@@ -1087,9 +1044,9 @@
         <!-- CTA Section -->
         <section class="py-40 text-center px-6">
             <h3 class="font-bebas text-6xl md:text-9xl mb-12">LET'S MAKE <br><span class="text-[#FF3B30]">SOME NOISE.</span></h3>
-            <p class="text-white/40 mb-16 max-w-md mx-auto">Tell us what you need. We’ll take care of the rest.</p>
+            <p class="text-white/40 mb-16 max-w-md mx-auto">Tell me what you need. I’ll take care of the rest.</p>
             <div class="flex justify-center flex-wrap">
-                <a href="contact.html" class="text-4xl md:text-5xl font-black border-b-4 border-[#FF3B30] hover:text-[#FF3B30] transition-colors uppercase">Let's Plan Your Shoot</a>
+                <a href="/contact" class="text-4xl md:text-5xl font-black border-b-4 border-[#FF3B30] hover:text-[#FF3B30] transition-colors uppercase">Let's Plan Your Shoot</a>
             </div>
         </section>
     </main>
@@ -1189,6 +1146,8 @@
 
         document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
     </script>
+<script src="xmas.js" defer></script>
+<script src="site.js" defer></script>
 </body>
 
 </html>
