@@ -40,7 +40,9 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:80;opa
 /* ---------- imza: zaman çizelgesi ---------- */
 #reel-line{position:fixed;top:0;left:0;height:1px;width:100%;background:var(--line);z-index:90}
 #reel-fill{height:100%;width:0;background:var(--champagne);transition:none}
-#timecode{position:fixed;left:28px;bottom:24px;z-index:90;font-size:11px;color:var(--smoke)}
+#timecode{position:fixed;left:24px;bottom:20px;z-index:90;font-size:11px;color:var(--smoke);
+  padding:7px 12px;border:1px solid var(--line);border-radius:999px;
+  background:rgba(20,18,16,.78);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);pointer-events:none}
 #timecode b{color:var(--bone);font-weight:400}
 
 /* ---------- header ---------- */
@@ -176,6 +178,9 @@ h1 em{font-style:italic;color:var(--champagne)}
   font-size:12px;color:var(--smoke);max-width:100%}
 .hero-foot p{max-width:38ch;line-height:1.7}
 .scroll-hint{font-size:11px}
+.hero-link{display:inline-block;margin-top:26px;font-size:11px;color:var(--bone);
+  border-bottom:1px solid var(--champagne);padding-bottom:3px;transition:color .3s,border-color .3s}
+.hero-link:hover{color:var(--champagne)}
 
 /* ---------- bölüm iskeleti ---------- */
 section{padding:18vh 28px}
@@ -296,7 +301,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:1px solid 
   .tier{padding:40px 28px}
   .about{grid-template-columns:1fr;gap:48px}
   .about .portrait{max-width:380px}
-  #timecode{left:20px;bottom:18px}
+  #timecode{left:14px;bottom:14px}
   footer{padding:28px 20px}
 }
 @media (max-width: 480px) {
@@ -323,7 +328,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:1px solid 
     <div class="bg-top"><div class="bg-inner"></div></div>
     <div class="bg-right"><div class="bg-inner"></div></div>
     <div class="bg"><div class="bg-inner"></div></div>
-    <div class="text">Helmet Local</div>
+    <div class="text">Local Series</div>
   </button>
 </header>
 
@@ -337,8 +342,11 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:1px solid 
     <p class="eyebrow mono reveal">Toronto — <s>43.65°N, 79.38°W</s> — Film & Photography</p>
     <h1 class="serif reveal">The art of <em>restraint.</em></h1>
     <div class="hero-foot reveal">
-      <p>Helmet is a one-person studio making film and photography for hospitality
-        and lifestyle brands — work that earns attention instead of demanding it.</p>
+      <div class="hero-copy">
+        <p>Helmet is a one-person studio making film and photography for hospitality
+          and lifestyle brands — work that earns attention instead of demanding it.</p>
+        <a class="hero-link mono" href="#work">View selected work&nbsp;&nbsp;→</a>
+      </div>
       <span class="scroll-hint mono">Scroll — 00:00:00:00</span>
     </div>
   </div>
@@ -432,7 +440,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:1px solid 
 <!-- ============ SERVICES ============ -->
 <section id="services">
   <div class="sec-head mono reveal" style="max-width:1280px;margin-inline:auto">
-    <span>What we make</span><span>Concept → Delivery</span>
+    <span>What I make</span><span>Concept → Delivery</span>
   </div>
 
   <div class="services">
@@ -517,13 +525,13 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:1px solid 
         planning, full crew when needed, a cinematic finish.
         <b>Local Series</b> is faster and lighter — the same eye, scaled for venues
         and local businesses with ongoing content needs. Not sure? Describe the
-        project; we'll tell you honestly which one fits.</div>
+        project; I'll tell you honestly which one fits.</div>
     </details>
 
     <details>
       <summary class="serif">How long does a project take?</summary>
       <div class="a">First drafts are delivered within <b>6–8 business days</b> after
-        the shoot. We take on a limited number of projects to keep quality where it
+        the shoot. I take on a limited number of projects to keep quality where it
         belongs; faster delivery is possible with a rush fee, depending on
         availability.</div>
     </details>
@@ -532,7 +540,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:1px solid 
       <summary class="serif">What does a project cost?</summary>
       <div class="a">Pricing depends on scope, production level and deliverables —
         Studio and Local Series are priced differently by design. A short message
-        about your project is enough for us to scope it and come back with a clear
+        about your project is enough for me to scope it and come back with a clear
         number.</div>
     </details>
 
@@ -556,7 +564,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:1px solid 
   <span class="mono reveal">Start a project</span><br>
   <a class="form-link serif reveal" href="contact.html" target="_blank">Inquiry Brief</a><br>
   <a class="mail serif reveal" href="mailto:info@helmet.media">info@helmet.media</a>
-  <p class="reveal">A short message about your project is enough. We take on a limited
+  <p class="reveal">A short message about your project is enough. I take on a limited
     number of productions to keep the quality where it belongs.</p>
 </section>
 
